@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vathana Nukphanny | Web Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <a href="#home">&lt;VN/&gt;</a>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero-section">
+            <div class="container hero-content fade-in">
+                <div class="hero-text">
+                    <p class="greeting">Hello, I'm</p>
+                    <h1 class="name">Vathana Nukphanny</h1>
+                    <h2 class="role"><span class="typewriter"></span><span class="cursor">|</span></h2>
+                    <p class="summary">I specialize in building clean, responsive, and highly functional digital experiences. I write the code that makes ideas work.</p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">View My Work</a>
+                        <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="./src/img/logo.jpg" alt="Vathana Nukphanny" onerror="this.src='https://via.placeholder.com/250x250?text=VN'">
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section">
+            <div class="container fade-in">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>Hi! I am a passionate Web Developer focused on creating elegant and efficient web applications using modern technologies like HTML, CSS, and JavaScript. My goal is to build scalable solutions that provide great user experiences.</p>
+                    </div>
+                    <div class="skills-container">
+                        <h3>Technologies I Use</h3>
+                        <div class="skills-grid">
+                            <span class="skill-tag">HTML/CSS3</span>
+                            <span class="skill-tag">JavaScript</span>
+                            <span class="skill-tag">Vue.js</span>
+                            <span class="skill-tag">Git & GitHub</span>
+                            <span class="skill-tag">Node.js</span>
+                            <span class="skill-tag">C++</span>
+                            <span class="skill-tag">C#</span>
+                            <span class="skill-tag">Python</span>
+                            <span class="skill-tag">FastAPI</span>
+                            <span class="skill-tag">Git</span>
+                            <span class="skill-tag">GitHub</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects-section">
+            <div class="container fade-in">
+                <h2 class="section-title">My Projects</h2>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-img-wrapper">
+                            <img src="./src/img/signIn.png" alt="Project 1" onerror="this.src='https://via.placeholder.com/400x250?text=Project+1'">
+                        </div>
+                        <div class="project-info">
+                            <h3>Sign in/Sign up</h3>
+                            <p>A responsive authentication UI featuring client-side validation, password-strength feedback, and accessible form controls. Built with HTML, CSS, and vanilla JavaScript, it demonstrates secure form handling patterns, simulated backend integration for token-based sessions, and graceful error states for a polished user experience.</p>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-img-wrapper">
+                            <img src="./src/img/hero2.png" alt="Project 2" onerror="this.src='https://via.placeholder.com/400x250?text=Project+2'">
+                        </div>
+                        <div class="project-info">
+                            <h3>Restaurants Menu</h3>
+                            <p>A responsive restaurants menu UI featuring a clean design, intuitive navigation, and seamless user experience. Built with HTML, CSS, and vanilla JavaScript, it demonstrates modern web development practices and provides an engaging interface for customers to browse and order food.</p>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-img-wrapper">
+                            <img src="./src/img/hero3.png" alt="Project 3" onerror="this.src='https://via.placeholder.com/400x250?text=Project+3'">
+                        </div>
+                        <div class="project-info">
+                            <h3>Project Gamma</h3>
+                            <p>A brief description of this awesome project and the technologies used to build it.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <div class="container fade-in text-center">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="contact-desc">I'm always open to discussing new projects, creative ideas, or opportunities to be part of your visions. Drop me an email, and let's build something awesome together!</p>
+                <a href="mailto:nukphannyvathana@gmail.com" class="btn btn-primary btn-large">Say Hello</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2024 Vathana Nukphanny. All rights reserved.</p>
+            <div class="social-links">
+                <a href="https://www.facebook.com/vathana.nukphanny" target="_blank" rel="noopener noreferrer">Facebook</a>
+                <a href="https://www.linkedin.com/in/vathana-nukphanny-9b1b4b1b3/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="https://github.com/vathana-nukphanny" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            document.querySelectorAll('.fade-in').forEach((el) => {
+                observer.observe(el);
+            });
+
+            const textArray = ["Web Developer", "Front-end Developer", "Problem Solver", "Creative Coder"];
+            const typingDelay = 100;
+            const erasingDelay = 50;
+            const newTextDelay = 2000;
+            let textArrayIndex = 0;
+            let charIndex = 0;
+            const typedTextSpan = document.querySelector(".typewriter");
+
+            function type() {
+                if (charIndex < textArray[textArrayIndex].length) {
+                    typedTextSpan.textContent += textArray[textArrayIndex].charAt(charIndex);
+                    charIndex++;
+                    setTimeout(type, typingDelay);
+                } else {
+                    setTimeout(erase, newTextDelay);
+                }
+            }
+
+            function erase() {
+                if (charIndex > 0) {
+                    typedTextSpan.textContent = textArray[textArrayIndex].substring(0, charIndex - 1);
+                    charIndex--;
+                    setTimeout(erase, erasingDelay);
+                } else {
+                    textArrayIndex++;
+                    if (textArrayIndex >= textArray.length) textArrayIndex = 0;
+                    setTimeout(type, typingDelay + 500);
+                }
+            }
+
+            if (textArray.length) setTimeout(type, newTextDelay);
+        });
+    </script>
+</body>
+</html>
